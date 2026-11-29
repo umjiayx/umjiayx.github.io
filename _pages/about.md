@@ -11,7 +11,9 @@ I am a third-year PhD student in Electrical and Computer Engineering at the **Un
 
 ## Research Interest
 
-My research interests focus on **generative models** (especially **diffusion models**), **representation learning** and **agentic AI**, with applications to scientific domains, e.g., **data assimilation** and **computational imaging**. Recently, I have started exploring **video generation** and **world models**, as I find these areas share foundational similarities with my previous work.
+- **Generative Models**: diffusion and flow models, their representations, and video generation.
+- **Agentic AI**: LLM agents for scientific discovery, including their evaluation and self-improvement.
+- **AI for Science**: generative priors for computational imaging, inverse problems, and data assimilation.
 
 ## Education
 
@@ -25,7 +27,7 @@ My research interests focus on **generative models** (especially **diffusion mod
 - **[Sep 2026]** I am honored to receive the [**Riethmiller Fellowship**](https://projects.propublica.org/nonprofits/organizations/386610474).
 - **[Sep 2026]** Our paper ["MCLR: Improving Conditional Modeling in Visual Generative Models via Inter-Class Likelihood-Ratio Maximization"](https://arxiv.org/abs/2603.22364) is accepted at **NeurIPS 2026** main track.
 - **[Sep 2026]** Our work ["Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems"](https://arxiv.org/abs/2610.04624) is accepted at **NeurIPS 2026** workshop (STODY).
-- **[May 2026]** Our paper ["Imaging-101: Benchmarking LLM Agents for Scientific Computational Imaging"](https://umjiayx.github.io) is accepted at **ICCP 2026 (Oral)**.
+- **[May 2026]** Our paper ["Imaging-101: Benchmarking LLM Agents for Scientific Computational Imaging"](https://ieeexplore.ieee.org/document/11668877) is accepted at **ICCP 2026 (Oral)**.
 - **[May 2026]** Four papers are accepted at **ICML 2026** workshop (FoGen): **[ForcingDAS](https://arxiv.org/abs/2605.14285) (Spotlight)**, [ICR](https://arxiv.org/abs/2606.09718), **[MCLR](https://arxiv.org/abs/2603.22364) (Oral)**, and [DFD](https://arxiv.org/abs/2606.18478).
 - **[May 2026]** I have joined **Bytedance** as a research scientist intern (Seed, Agentic AI for Science), working on agentic scientific discovery.
 - **[Apr 2026]** Our paper ["Evaluating the Representation Space of Diffusion Models via Self-Supervised Principles"](https://arxiv.org/abs/2606.09718) is accepted at **ICML 2026 (Poster)** main track.
