@@ -36,15 +36,10 @@
       color: #333;
     }
 
-    .pub-venue {
-      font-size: 0.9em;
-      margin: 0 0 0.25em;
-      font-style: italic;
-    }
-
     .pub-links {
       font-size: 0.85em;
-      margin: 0 0 0.5em;
+      margin: 0.35em 0 0;
+      align-items: center;
       display: flex;
       flex-wrap: wrap;
       gap: 0.7em;
@@ -74,6 +69,28 @@
         }
       }
 
+      .pub-btn--venue {
+        background: #eef2ff;
+        color: #3730a3;
+        border-color: #c7d2fe;
+
+        .venue-track {
+          margin-left: 0.15em;
+          padding: 0 0.5em;
+          border-radius: 999px;
+          background: #ea580c;
+          color: #fff;
+          font-size: 0.85em;
+          line-height: 1.6;
+        }
+
+        &:hover,
+        &:focus {
+          background: #e0e7ff;
+          color: #312e81;
+        }
+      }
+
       .pub-btn--paper {
         background: var(--global-link-color);
 
@@ -94,12 +111,18 @@
       }
     }
 
-    .pub-desc {
-      font-size: 0.88em;
-      color: #444;
-      margin: 0;
-      line-height: 1.45;
-    }
+  }
+}
+
+html[data-theme="dark"] .pub-entry .pub-text .pub-links .pub-btn--venue {
+  background: rgba(129, 140, 248, 0.14);
+  color: #c7d2fe;
+  border-color: rgba(129, 140, 248, 0.4);
+
+  &:hover,
+  &:focus {
+    background: rgba(129, 140, 248, 0.24);
+    color: #e0e7ff;
   }
 }
 

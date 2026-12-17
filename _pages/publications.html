@@ -5,11 +5,6 @@ permalink: /publications/
 author_profile: true
 ---
 
-<style>
-  .pub-venue   { font-style: normal; font-weight: bold; }
-  .venue-name  { color: magenta; }
-  .venue-track { color: red; }
-</style>
 
 {% if site.author.googlescholar %}
   <p>You can also find my articles on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>
@@ -26,12 +21,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11668877">Imaging-101: Benchmarking LLM Agents for Scientific Computational Imaging</a></p>
     <p class="pub-authors">Siyi Chen*, Jiahe Ying*, <strong>Yixuan Jia</strong>*, Yuxuan Gu*, Enze Ye, Weimin Bai, Zhijun Zeng, Shaochi Ren, Binhong Gao, Yubing Li, Tianhan Zhang, He Sun†</p>
-    <p class="pub-venue"><span class="venue-name">ICCP 2026</span> <span class="venue-track">(Oral)</span></p>
     <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://ieeexplore.ieee.org/document/11668877">ICCP 2026 <span class="venue-track">Oral</span></a>
       <a class="pub-btn pub-btn--paper" href="https://ieeexplore.ieee.org/document/11668877"><i class="fas fa-file-lines"></i> Paper</a>
       <a class="pub-btn pub-btn--code" href="https://github.com/AI4ImagingLab/imaging-101-release"><i class="fab fa-github"></i> Code</a>
     </p>
-    <p class="pub-desc">We introduce Imaging-101, a comprehensive benchmark evaluating LLM agents on scientific computational imaging tasks, revealing key failure modes including domain-specific scientific knowledge gaps, "scientific debugging atrophy," and lack of physics-grounded numerical intuition for units, scaling, and conditioning.</p>
   </div>
 </div>
 
@@ -42,9 +36,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://arxiv.org/abs/2605.14285">ForcingDAS: Unified and Robust Data Assimilation via Diffusion Forcing</a></p>
     <p class="pub-authors"><strong>Yixuan Jia</strong>†, Siyi Chen, Yida Pan, Xiao Li, Lianghe Shi, Chanyong Jung, Haijie Yuan, Ismail Alkhouri, Yue Cynthia Wu, Saiprasad Ravishankar, Jeffrey Fessler, Qing Qu</p>
-    <p class="pub-venue"><span class="venue-name">ICML 2026 Workshop</span> <span class="venue-track">(Spotlight)</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2605.14285"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://github.com/umjiayx/ForcingDAS"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We introduce ForcingDAS, a diffusion-forcing data assimilation framework that learns a joint-trajectory prior to reduce error accumulation, with a single trained model spanning the full filtering-to-smoothing spectrum at inference time.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://arxiv.org/abs/2605.14285">ICML 2026 Workshop <span class="venue-track">Spotlight</span></a>
+      <a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2605.14285"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://github.com/umjiayx/ForcingDAS"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -55,9 +51,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://arxiv.org/pdf/2606.09718">Evaluating the Representation Space of Diffusion Models via Self-Supervised Principles</a></p>
     <p class="pub-authors">Xiao Li*, <strong>Yixuan Jia</strong>*, Zekai Zhang, Xiang Li, Lianghe Shi, Jinxin Zhou, Zhihui Zhu, Liyue Shen, Qing Qu†</p>
-    <p class="pub-venue"><span class="venue-name">ICML 2026</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://umjiayx.github.io/publications/"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We propose the Invariant Contamination Ratio (ICR), a label-free metric based on Fisher-style invariance–residual decomposition to evaluate diffusion model feature quality across noise levels and training stages. ICR identifies optimal noise levels for feature extraction and serves as an early signal of memorization under limited data, without requiring labels or generation.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://arxiv.org/abs/2606.09718">ICML 2026</a>
+      <a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2606.09718"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -68,9 +66,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://neurips.cc/virtual/2025/loc/san-diego/poster/120192">FlowDAS: A Stochastic Interpolant-Based Framework for Data Assimilation</a></p>
     <p class="pub-authors">Siyi Chen*, <strong>Yixuan Jia</strong>*, Qing Qu, He Sun†, Jeffrey Fessler</p>
-    <p class="pub-venue"><span class="venue-name">NeurIPS 2025</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/951690f8dae19c76394404540b7ca734-Abstract-Conference.html"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://github.com/umjiayx/FlowDAS"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We introduce FlowDAS, a generative data assimilation framework that uses stochastic interpolants to learn observation-conditioned state transition dynamics from data, enabling step-by-step state estimation for stochastic dynamical systems without requiring known physical models.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/951690f8dae19c76394404540b7ca734-Abstract-Conference.html">NeurIPS 2025</a>
+      <a class="pub-btn pub-btn--paper" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/951690f8dae19c76394404540b7ca734-Abstract-Conference.html"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://github.com/umjiayx/FlowDAS"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -81,9 +81,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://link.springer.com/article/10.1186/s40658-025-00762-3">Shorter SPECT Scans Using Self-Supervised Coordinate Learning to Synthesize Skipped Projection Views</a></p>
     <p class="pub-authors">Zongyu Li*, <strong>Yixuan Jia</strong>*†, Xiaojian Xu, Jason Hu, Yuni Dewaraja, Jeffrey Fessler</p>
-    <p class="pub-venue"><span class="venue-name">EJNMMI Physics</span> | <span class="venue-name">IMSI Computational Imaging 2024 Workshop</span> <span class="venue-track">(Oral)</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://link.springer.com/article/10.1186/s40658-025-00762-3"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://github.com/umjiayx/sperf"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We adapt the neural radiance field (NeRF) concept to SPECT imaging, enabling significant reduction in acquisition time (by 2×, 4×, or 8×) via self-supervised coordinate learning to synthesize skipped projection views.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://link.springer.com/article/10.1186/s40658-025-00762-3">EJNMMI Physics | IMSI Computational Imaging 2024 Workshop <span class="venue-track">Oral</span></a>
+      <a class="pub-btn pub-btn--paper" href="https://link.springer.com/article/10.1186/s40658-025-00762-3"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://github.com/umjiayx/sperf"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -94,9 +96,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://link.springer.com/article/10.1186/s40658-023-00598-9">Y90 SPECT Scatter Estimation and Voxel Dosimetry Using a Unified Deep Learning Framework</a></p>
     <p class="pub-authors"><strong>Yixuan Jia</strong>†, Zongyu Li, Azadeh Akhavanallaf, Jeffrey Fessler, Yuni Dewaraja</p>
-    <p class="pub-venue"><span class="venue-name">EJNMMI Physics</span> | <span class="venue-name">SNMMI 2023</span> <span class="venue-track">(Oral)</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://link.springer.com/article/10.1186/s40658-023-00598-9"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://github.com/umjiayx/spect0"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We developed a unified three-stage deep learning framework for clinical Y90 SPECT imaging: CNN-based scatter estimation, SPECT reconstruction with scatter correction, and dose-rate map generation.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://link.springer.com/article/10.1186/s40658-023-00598-9">EJNMMI Physics | SNMMI 2023 <span class="venue-track">Oral</span></a>
+      <a class="pub-btn pub-btn--paper" href="https://link.springer.com/article/10.1186/s40658-023-00598-9"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://github.com/umjiayx/spect0"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -109,9 +113,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://arxiv.org/abs/2612.26031">Raster or Random? Let the Data Decide</a></p>
     <p class="pub-authors">Lianghe Shi, Guangchen Li, Huijie Zhang, <strong>Yixuan Jia</strong>, Qing Qu</p>
-    <p class="pub-venue"><span class="venue-name">ICLR 2027</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2612.26031"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We build a unified causal-attention framework that isolates generation order as the only variable. Autoregressive order wins on language while random order wins on images, and we explain the gap through training-time order augmentation and inference-time shift accumulation.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://arxiv.org/abs/2612.26031">ICLR 2027</a>
+      <a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2612.26031"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -122,9 +128,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://openreview.net/forum?id=YYFylX7aIL">Directional Phase Transitions in Reward Guidance for Flow Models</a></p>
     <p class="pub-authors">Chanyong Jung, <strong>Yixuan Jia</strong>, Yida Pan, Ismail Alkhouri, Wael H. Ali, Liyue Shen, Qing Qu</p>
-    <p class="pub-venue"><span class="venue-name">ICLR 2027</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://openreview.net/forum?id=YYFylX7aIL"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We introduce a directional expansion rate that reveals a contraction–expansion–contraction phase structure in reward-guided flow sampling, and propose an adjoint-based control within the expansion window that improves reward alignment on data assimilation, PDE solving, and text-to-image generation.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://openreview.net/forum?id=YYFylX7aIL">ICLR 2027</a>
+      <a class="pub-btn pub-btn--paper" href="https://openreview.net/forum?id=YYFylX7aIL"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -135,9 +143,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://openreview.net/forum?id=CByObrgybi">DeCache: Decoupled and Damped Memory Purification for Robust Streaming Video Enhancement</a></p>
     <p class="pub-authors">Rongpeng Zhu, Weimin Bai, <strong>Yixuan Jia</strong>, Kai Zhao, He Sun</p>
-    <p class="pub-venue"><span class="venue-name">ICLR 2027</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://openreview.net/forum?id=CByObrgybi"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We propose DeCache, a training-free streaming video super-resolution framework that decouples observation-conditioned rendering from KV-cache memory writing, preventing degraded frames from contaminating temporal memory and achieving state-of-the-art perceptual quality.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://openreview.net/forum?id=CByObrgybi">ICLR 2027</a>
+      <a class="pub-btn pub-btn--paper" href="https://openreview.net/forum?id=CByObrgybi"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -148,9 +158,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://arxiv.org/abs/2610.04624">Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems</a></p>
     <p class="pub-authors">Yida Pan, Muhammad H. Ashiq, Chanyong Jung, <strong>Yixuan Jia</strong>, Jonah M. Miller, Qing Qu, Ismail Alkhouri</p>
-    <p class="pub-venue"><span class="venue-name">ICLR 2027</span> | <span class="venue-name">NeurIPS 2026 Workshop</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2610.04624"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We propose Function space Backward-Consistent Sampling (FunBCS), which enforces physics consistency by optimizing in the denoiser's input space rather than its output space, and prove it minimizes error on unobserved regions where output-space methods fail for discontinuous PDEs. Across four PDE inverse problems, FunBCS reduces reconstruction error by 27–64% while running 1.4–2.1× faster than the prior state of the art.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://arxiv.org/abs/2610.04624">ICLR 2027 | NeurIPS 2026 Workshop</a>
+      <a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2610.04624"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -161,9 +173,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://arxiv.org/abs/2611.25621">DAWN: Robust Neural Blind Deconvolution via Alternating Wiener Guidance</a></p>
     <p class="pub-authors">Yida Pan, <strong>Yixuan Jia</strong>, Chaoyan Huang, Qing Qu, Ismail Alkhouri</p>
-    <p class="pub-venue"><span class="venue-name">arXiv 2026</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2611.25621"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We propose DAWN, a training-data-free deep image prior framework for blind deconvolution under heavy noise. It alternates between injecting Wiener-filter estimates into the network input and refining them with the network's own prior, with autoencoding regularization for more reliable kernel estimates. DAWN beats state-of-the-art methods on natural and scientific images under Gaussian and Poisson noise, with up to +4.5 dB over the next best baseline, and stays competitive with a diffusion model trained on large datasets.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://arxiv.org/abs/2611.25621">arXiv 2026</a>
+      <a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2611.25621"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -174,9 +188,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://arxiv.org/abs/2606.18478">Data-Forcing Distillation: Restoring Diversity and Fidelity in Few-Step Video Generation</a></p>
     <p class="pub-authors">Siyi Chen, Shaowei Liu, <strong>Yixuan Jia</strong>, Zian Wang, Huan Ling, Qing Qu, Jun Gao†</p>
-    <p class="pub-venue"><span class="venue-name">ICML 2026 Workshop</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2606.18478"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We propose Data-Forcing Distillation (DFD), a distillation method that restores both diversity and fidelity in few-step video generation, enabling efficient sampling without sacrificing generation quality.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://arxiv.org/abs/2606.18478">ICML 2026 Workshop</a>
+      <a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2606.18478"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -187,9 +203,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://arxiv.org/abs/2603.22364">MCLR: Improving Conditional Modeling in Visual Generative Models via Inter-Class Likelihood-Ratio Maximization</a></p>
     <p class="pub-authors">Xiang Li†, <strong>Yixuan Jia</strong>, Xiao Li, Jeffrey Fessler, Rongrong Wang, Qing Qu</p>
-    <p class="pub-venue"><span class="venue-name">NeurIPS 2026</span> | <span class="venue-name">ICML 2026 Workshop</span> <span class="venue-track">(Oral)</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2603.22364"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We propose MCLR, a principled alignment objective that maximizes inter-class likelihood-ratios during training, enabling diffusion models to achieve classifier-free guidance-like improvements under standard sampling without inference-time guidance. We further establish a formal equivalence between CFG and alignment-based objectives.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://arxiv.org/abs/2603.22364">NeurIPS 2026 | ICML 2026 Workshop <span class="venue-track">Oral</span></a>
+      <a class="pub-btn pub-btn--paper" href="https://arxiv.org/abs/2603.22364"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -200,9 +218,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://umjiayx.github.io/">Deep Residual Learning Framework for Scatter Estimation in SPECT Imaging of Alpha Emitters: Application in <sup>211</sup>At SPECT</a></p>
     <p class="pub-authors">Fardin Hussain, <strong>Yixuan Jia</strong>, Zongyu Li, Zhonglin Lu, Jeffrey Fessler, Yuni Dewaraja†</p>
-    <p class="pub-venue"><span class="venue-name">JNM Supplementary</span> | <span class="venue-name">SNMMI 2026</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://umjiayx.github.io/publications/"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We develop a deep residual learning framework for scatter estimation in SPECT imaging of alpha emitters, demonstrated on <sup>211</sup>At SPECT to enable more accurate quantitative imaging for targeted alpha therapy.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://umjiayx.github.io/publications/">JNM Supplementary | SNMMI 2026</a>
+      <a class="pub-btn pub-btn--paper" href="https://umjiayx.github.io/publications/"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -213,9 +233,11 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://jnm.snmjournals.org/content/65/supplement_2/241583.abstract">Segment Anything Model for SPECT (SAMS): Novel Implementation in SPECT Imaging for Tumor Segmentation</a></p>
     <p class="pub-authors">Zhonglin Lu, Zongyu Li, <strong>Yixuan Jia</strong>, Gefei Chen, Molly Roseland, Greta Mok, Yuni Dewaraja†</p>
-    <p class="pub-venue"><span class="venue-name">JNM Supplementary</span> | <span class="venue-name">SNMMI 2024</span> <span class="venue-track">(Oral)</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://jnm.snmjournals.org/content/65/supplement_2/241583.abstract"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">We adapt the Segment Anything Model (SAM) to SPECT imaging, enabling accurate tumor segmentation in nuclear medicine images.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://jnm.snmjournals.org/content/65/supplement_2/241583.abstract">JNM Supplementary | SNMMI 2024 <span class="venue-track">Oral</span></a>
+      <a class="pub-btn pub-btn--paper" href="https://jnm.snmjournals.org/content/65/supplement_2/241583.abstract"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
 
@@ -226,8 +248,10 @@ author_profile: true
   <div class="pub-text">
     <p class="pub-title"><a href="https://www.mdpi.com/1424-8220/18/6/1762">Progress of Inertial Microfluidics in Principle and Application</a></p>
     <p class="pub-authors">Yixing Gou, <strong>Yixuan Jia</strong>, Peng Wang†, Changku Sun</p>
-    <p class="pub-venue"><span class="venue-name">Sensors</span></p>
-    <p class="pub-links"><a class="pub-btn pub-btn--paper" href="https://www.mdpi.com/1424-8220/18/6/1762"><i class="fas fa-file-lines"></i> Paper</a> <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a></p>
-    <p class="pub-desc">A comprehensive review of inertial microfluidics, covering the underlying physical principles and applications in particle manipulation, separation, and biomedical analysis.</p>
+    <p class="pub-links">
+      <a class="pub-btn pub-btn--venue" href="https://www.mdpi.com/1424-8220/18/6/1762">Sensors</a>
+      <a class="pub-btn pub-btn--paper" href="https://www.mdpi.com/1424-8220/18/6/1762"><i class="fas fa-file-lines"></i> Paper</a>
+      <a class="pub-btn pub-btn--code" href="https://umjiayx.github.io/publications/"><i class="fab fa-github"></i> Code</a>
+    </p>
   </div>
 </div>
