@@ -12,7 +12,8 @@ I am a final-year PhD student in Electrical and Computer Engineering at the **Un
 ## Research Interest
 
 - **Generative Models**: diffusion and flow models, their representations, and video generation.
-- **Agentic AI**: LLM agents for scientific discovery, including their evaluation and self-improvement.
+- **Post-Training**: reinforcement learning (e.g., GRPO) and reward guidance for LLMs and generative models.
+- **Agentic AI and Multi-Agent Systems**: LLM agents and multi-agent systems for scientific discovery, including their evaluation and self-improvement.
 - **AI for Science**: generative priors for computational imaging, inverse problems, and data assimilation.
 
 ## Education
@@ -24,15 +25,16 @@ I am a final-year PhD student in Electrical and Computer Engineering at the **Un
 
 ## News
 
-- **[Sep 2026]** I am honored to receive the [**Riethmiller Fellowship**](https://projects.propublica.org/nonprofits/organizations/386610474).
-- **[Sep 2026]** Our paper ["MCLR: Improving Conditional Modeling in Visual Generative Models via Inter-Class Likelihood-Ratio Maximization"](https://arxiv.org/abs/2603.22364) is accepted at **NeurIPS 2026** main track.
-- **[Sep 2026]** Our work ["Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems"](https://arxiv.org/abs/2610.04624) is accepted at **NeurIPS 2026** workshop (STODY).
-- **[May 2026]** Our paper ["Imaging-101: Benchmarking LLM Agents for Scientific Computational Imaging"](https://ieeexplore.ieee.org/document/11668877) is accepted at **ICCP 2026 (Oral)**.
-- **[May 2026]** Four papers are accepted at **ICML 2026** workshop (FoGen): **[ForcingDAS](https://arxiv.org/abs/2605.14285) (Spotlight)**, [ICR](https://arxiv.org/abs/2606.09718), **[MCLR](https://arxiv.org/abs/2603.22364) (Oral)**, and [DFD](https://arxiv.org/abs/2606.18478).
-- **[May 2026]** I have joined **Bytedance** as a research scientist intern (Seed, Agentic AI for Science), working on agentic scientific discovery.
-- **[Apr 2026]** Our paper ["Evaluating the Representation Space of Diffusion Models via Self-Supervised Principles"](https://arxiv.org/abs/2606.09718) is accepted at **ICML 2026 (Poster)** main track.
-- **[Mar 2026]** Our recent work ["Deep Residual Learning Framework for Scatter Estimation in SPECT Imaging of Alpha Emitters"](https://jnm.snmjournals.org/content/67/supplement_1/261272.abstract) is accepted at **SNMMI 2026**.
-- **[Sep 2025]** Our paper ["FlowDAS: A Stochastic Interpolant-based Framework for Data Assimilation"](https://neurips.cc/virtual/2025/loc/san-diego/poster/120192) is accepted at **NeurIPS 2025** main track.
+- \[12/2026\] Four of our papers were accepted by ICLR 2027: [Raster or Random?](https://arxiv.org/abs/2612.26031), [Directional Phase Transitions](/publications/), [DeCache](/publications/), and [FunBCS](https://arxiv.org/abs/2610.04624)!
+- \[09/2026\] I am honored to receive the [Riethmiller Fellowship](https://projects.propublica.org/nonprofits/organizations/386610474)!
+- \[09/2026\] Our work on [MCLR](https://arxiv.org/abs/2603.22364) was accepted by NeurIPS 2026!
+- \[09/2026\] Our work on [FunBCS](https://arxiv.org/abs/2610.04624) was accepted by the NeurIPS 2026 STODY Workshop!
+- \[05/2026\] Our work on [Imaging-101](https://ieeexplore.ieee.org/document/11668877) was accepted by ICCP 2026 and selected as Oral!
+- \[05/2026\] Four of our papers were accepted by the ICML 2026 FoGen Workshop: [ForcingDAS](https://arxiv.org/abs/2605.14285) (Spotlight), [ICR](https://arxiv.org/abs/2606.09718), [MCLR](https://arxiv.org/abs/2603.22364) (Oral), and [DFD](https://arxiv.org/abs/2606.18478)!
+- \[05/2026\] I joined ByteDance Seed as a research scientist intern (Agentic AI for Science), working on agentic scientific discovery.
+- \[04/2026\] Our work on [ICR](https://arxiv.org/abs/2606.09718) was accepted by ICML 2026!
+- \[03/2026\] Our work on [scatter estimation for alpha-emitter SPECT](https://jnm.snmjournals.org/content/67/supplement_1/261272.abstract) was accepted by SNMMI 2026!
+- \[09/2025\] Our work on [FlowDAS](https://neurips.cc/virtual/2025/loc/san-diego/poster/120192) was accepted by NeurIPS 2025!
 
 ## Beyond Work
 
