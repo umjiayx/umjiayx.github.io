@@ -12,8 +12,7 @@ I am a final-year PhD student in Electrical and Computer Engineering at the **Un
 ## Research Interest
 
 - **Generative Models**: diffusion and flow models, their representations, and video generation.
-- **Post-Training**: reinforcement learning (e.g., GRPO) and reward guidance for LLMs and generative models.
-- **Agentic AI and Multi-Agent Systems**: LLM agents and multi-agent systems for scientific discovery, including their evaluation and self-improvement.
+- **Agentic AI and Post-Training**: LLM agents and multi-agent systems for scientific discovery, including their evaluation and self-improvement through reinforcement learning post-training (e.g., GRPO) and reward guidance.
 - **AI for Science**: generative priors for computational imaging, inverse problems, and data assimilation.
 
 ## Education
@@ -25,7 +24,7 @@ I am a final-year PhD student in Electrical and Computer Engineering at the **Un
 
 ## News
 
-- \[12/2026\] Four of our papers were accepted by ICLR 2027: [Raster or Random?](https://arxiv.org/abs/2612.26031), [Directional Phase Transitions](/publications/), [DeCache](/publications/), and [FunBCS](https://arxiv.org/abs/2610.04624)!
+- \[12/2026\] Four of our papers were accepted by ICLR 2027: [Raster or Random?](https://arxiv.org/abs/2612.26031), [Directional Phase Transitions](https://openreview.net/forum?id=YYFylX7aIL), [DeCache](https://openreview.net/forum?id=CByObrgybi), and [FunBCS](https://arxiv.org/abs/2610.04624)!
 - \[09/2026\] I am honored to receive the [Riethmiller Fellowship](https://projects.propublica.org/nonprofits/organizations/386610474)!
 - \[09/2026\] Our work on [MCLR](https://arxiv.org/abs/2603.22364) was accepted by NeurIPS 2026!
 - \[09/2026\] Our work on [FunBCS](https://arxiv.org/abs/2610.04624) was accepted by the NeurIPS 2026 STODY Workshop!
