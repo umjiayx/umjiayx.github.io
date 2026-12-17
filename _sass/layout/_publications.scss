@@ -69,45 +69,45 @@
         }
       }
 
-      // Palette: site teal as the accent, cool neutrals for structure,
-      // muted coral (teal's complement) only for Oral/Spotlight highlights.
+      // Palette: slate-blue venue pill, teal Paper, charcoal Code,
+      // amber only for Oral/Spotlight highlights.
       .pub-btn--venue {
-        background: #f4f7f8;
-        color: #2c3e45;
-        border-color: #d3dde0;
+        background: #e8eef7;
+        color: #345485;
+        border-color: #cfdbed;
 
         .venue-track {
           margin-left: 0.15em;
           padding: 0 0.55em;
           border-radius: 999px;
-          background: #fbe8e2;
-          color: #b5523b;
+          background: #fff1dc;
+          color: #b45309;
           font-size: 0.85em;
           line-height: 1.6;
         }
 
         &:hover,
         &:focus {
-          background: #e8eff1;
-          color: #1f2f35;
+          background: #dbe5f3;
+          color: #2a4570;
         }
       }
 
       .pub-btn--paper {
-        background: #2f7f93;
+        background: #2e8194;
 
         &:hover,
         &:focus {
-          background: #276a7b;
+          background: #266b7b;
         }
       }
 
       .pub-btn--code {
-        background: #3d4a52;
+        background: #3e4954;
 
         &:hover,
         &:focus {
-          background: #2f3a41;
+          background: #303943;
         }
       }
     }
@@ -117,18 +117,18 @@
 
 html[data-theme="dark"] .pub-entry .pub-text .pub-links {
   .pub-btn--venue {
-    background: rgba(255, 255, 255, 0.06);
-    color: #e3eaec;
-    border-color: rgba(255, 255, 255, 0.28);
+    background: rgba(120, 155, 210, 0.14);
+    color: #c9d8ef;
+    border-color: rgba(150, 180, 225, 0.35);
 
     .venue-track {
-      background: rgba(232, 140, 115, 0.22);
-      color: #f2b3a1;
+      background: rgba(245, 158, 11, 0.2);
+      color: #fcd34d;
     }
 
     &:hover,
     &:focus {
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(120, 155, 210, 0.24);
       color: #fff;
     }
   }
