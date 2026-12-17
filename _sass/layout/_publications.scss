@@ -69,44 +69,45 @@
         }
       }
 
+      // Palette: site teal as the accent, cool neutrals for structure,
+      // muted coral (teal's complement) only for Oral/Spotlight highlights.
       .pub-btn--venue {
-        background: #eef2ff;
-        color: #3730a3;
-        border-color: #c7d2fe;
+        background: #f4f7f8;
+        color: #2c3e45;
+        border-color: #d3dde0;
 
         .venue-track {
           margin-left: 0.15em;
-          padding: 0 0.5em;
+          padding: 0 0.55em;
           border-radius: 999px;
-          background: #ea580c;
-          color: #fff;
+          background: #fbe8e2;
+          color: #b5523b;
           font-size: 0.85em;
           line-height: 1.6;
         }
 
         &:hover,
         &:focus {
-          background: #e0e7ff;
-          color: #312e81;
+          background: #e8eff1;
+          color: #1f2f35;
         }
       }
 
       .pub-btn--paper {
-        background: var(--global-link-color);
+        background: #2f7f93;
 
         &:hover,
         &:focus {
-          filter: brightness(0.9);
+          background: #276a7b;
         }
       }
 
       .pub-btn--code {
-        background: #24292f;
-        border-color: rgba(255, 255, 255, 0.12);
+        background: #3d4a52;
 
         &:hover,
         &:focus {
-          background: #3a4047;
+          background: #2f3a41;
         }
       }
     }
@@ -114,15 +115,30 @@
   }
 }
 
-html[data-theme="dark"] .pub-entry .pub-text .pub-links .pub-btn--venue {
-  background: rgba(129, 140, 248, 0.14);
-  color: #c7d2fe;
-  border-color: rgba(129, 140, 248, 0.4);
+html[data-theme="dark"] .pub-entry .pub-text .pub-links {
+  .pub-btn--venue {
+    background: rgba(255, 255, 255, 0.06);
+    color: #e3eaec;
+    border-color: rgba(255, 255, 255, 0.28);
 
-  &:hover,
-  &:focus {
-    background: rgba(129, 140, 248, 0.24);
-    color: #e0e7ff;
+    .venue-track {
+      background: rgba(232, 140, 115, 0.22);
+      color: #f2b3a1;
+    }
+
+    &:hover,
+    &:focus {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+    }
+  }
+
+  .pub-btn--paper {
+    background: #0e8fae;
+  }
+
+  .pub-btn--code {
+    background: #5b6870;
   }
 }
 
