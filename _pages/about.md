@@ -19,15 +19,27 @@ I am a final-year PhD student in Electrical and Computer Engineering at the **Un
   <div class="cv-row">
     <div class="cv-logo"><img src="/images/logos/umich.png" alt="University of Michigan"></div>
     <div class="cv-body">
-      <div class="cv-line"><span><strong>Ph.D., Electrical and Computer Engineering</strong>, University of Michigan</span><span class="cv-date">2023 – present</span></div>
-      <div class="cv-line"><span><strong>M.S., Electrical and Computer Engineering</strong>, University of Michigan</span><span class="cv-date">2020 – 2022</span></div>
+      <div class="cv-entry">
+        <div class="cv-line"><span><strong>Ph.D., Electrical and Computer Engineering</strong></span><span class="cv-date">2023 – 2027 (expected)</span></div>
+        <div class="cv-desc">University of Michigan</div>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-line"><span><strong>M.S., Electrical and Computer Engineering</strong></span><span class="cv-date">2020 – 2022</span></div>
+        <div class="cv-desc">University of Michigan</div>
+      </div>
     </div>
   </div>
   <div class="cv-row">
     <div class="cv-logo"><img src="/images/logos/tsinghua.png" alt="Tsinghua University"></div>
     <div class="cv-body">
-      <div class="cv-line"><span><strong>B.S., Instrument Science and Technology</strong>, Tsinghua University</span><span class="cv-date">2014 – 2018</span></div>
-      <div class="cv-line"><span><strong>B.B.A., Business Administration</strong> (Secondary), Tsinghua University</span><span class="cv-date">2014 – 2018</span></div>
+      <div class="cv-entry">
+        <div class="cv-line"><span><strong>B.S., Instrument Science and Technology</strong></span><span class="cv-date">2014 – 2018</span></div>
+        <div class="cv-desc">Tsinghua University</div>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-line"><span><strong>B.B.A., Business Administration (Secondary)</strong></span><span class="cv-date">2014 – 2018</span></div>
+        <div class="cv-desc">Tsinghua University</div>
+      </div>
     </div>
   </div>
 </div>
