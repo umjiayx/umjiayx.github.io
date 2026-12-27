@@ -7,7 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-I am a final-year PhD student in Electrical and Computer Engineering at the **University of Michigan**, advised by [Jeffrey Fessler](https://web.eecs.umich.edu/~fessler/) and [Qing Qu](https://qingqu.engin.umich.edu/) ([DeepThink Lab](https://deepthink-umich.github.io/)). My research covers **generative models** (diffusion and flow models, their representations, and video generation), **agentic AI and post-training** (LLM agents and multi-agent systems for scientific discovery, including their evaluation and self-improvement through RL post-training such as GRPO and reward guidance), and **AI for science** (generative priors for computational imaging, inverse problems, and data assimilation).
+I am a final-year PhD student in Electrical and Computer Engineering at the **University of Michigan**, advised by [Jeffrey Fessler](https://web.eecs.umich.edu/~fessler/) and [Qing Qu](https://qingqu.engin.umich.edu/) ([DeepThink Lab](https://deepthink-umich.github.io/)). My research interests include:
+
+- **Generative Models**: diffusion and flow models, their representations, and video generation.
+- **Agentic AI and Post-Training**: LLM agents and multi-agent systems for scientific discovery, including their evaluation and self-improvement through reinforcement learning post-training (e.g., GRPO) and reward guidance.
+- **AI for Science**: generative priors for computational imaging, inverse problems, and data assimilation.
 
 ## Education
 
@@ -22,7 +26,8 @@ I am a final-year PhD student in Electrical and Computer Engineering at the **Un
   <div class="cv-row">
     <div class="cv-logo"><img src="/images/logos/tsinghua.png" alt="Tsinghua University"></div>
     <div class="cv-body">
-      <div class="cv-line"><span><strong>B.S., Instrument Science and Technology</strong>; B.B.A. (secondary), Tsinghua University</span><span class="cv-date">2014 – 2018</span></div>
+      <div class="cv-line"><span><strong>B.S., Instrument Science and Technology</strong>, Tsinghua University</span><span class="cv-date">2014 – 2018</span></div>
+      <div class="cv-line"><span><strong>B.B.A. (Secondary Degree)</strong>, Tsinghua University</span><span class="cv-date">2014 – 2018</span></div>
     </div>
   </div>
 </div>
@@ -49,6 +54,13 @@ I am a final-year PhD student in Electrical and Computer Engineering at the **Un
     <div class="cv-body">
       <div class="cv-line"><span><strong>Graduate Student Instructor</strong>, University of Michigan</span><span class="cv-date">2022 – 2025</span></div>
       <div class="cv-desc">Matrix methods, optimization, and machine learning courses</div>
+    </div>
+  </div>
+  <div class="cv-row">
+    <div class="cv-logo"><img src="/images/logos/woobo.png" alt="Woobo"></div>
+    <div class="cv-body">
+      <div class="cv-line"><span><strong>Algorithm Development Engineer Intern</strong>, Woobo</span><span class="cv-date">2018 – 2019</span></div>
+      <div class="cv-desc">Speech recognition system</div>
     </div>
   </div>
 </div>
