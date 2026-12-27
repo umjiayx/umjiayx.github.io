@@ -7,18 +7,18 @@
 .cv-row {
   display: flex;
   align-items: center;
-  gap: 1em;
-  margin-bottom: 0.85em;
+  gap: 1.2em;
+  margin-bottom: 1em;
 }
 
 .cv-logo {
   flex-shrink: 0;
-  width: 84px;
-  height: 46px;
+  width: 126px;
+  height: 69px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 4px 6px;
+  padding: 6px 9px;
   box-sizing: border-box;
   background: #fff;
   border-radius: 6px;
@@ -70,7 +70,7 @@ html[data-theme="dark"] {
     gap: 0;
   }
   .cv-logo {
-    width: 64px;
-    height: 38px;
+    width: 96px;
+    height: 52px;
   }
 }
