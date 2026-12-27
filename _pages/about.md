@@ -37,7 +37,7 @@ I am a final-year PhD student in Electrical and Computer Engineering at the **Un
         <div class="cv-desc">Tsinghua University</div>
       </div>
       <div class="cv-entry">
-        <div class="cv-line"><span><strong>B.B.A., Business Administration</strong></span><span class="cv-date">2014 – 2018</span></div>
+        <div class="cv-line"><span><strong>B.B.A., Business Administration</strong></span><span class="cv-date">2015 – 2018</span></div>
         <div class="cv-desc">Tsinghua University</div>
       </div>
     </div>
