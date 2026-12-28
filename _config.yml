@@ -158,6 +158,10 @@ analytics:
   google:
     tracking_id          :
 
+# Visitor map on the About page (https://mapmyvisitors.com)
+visitor_map:
+  key                    : "tgWLaqAaGW2BLmSKqCsP995Rawu2wFf-XVJXGyBgJRg" # the value after "d=" in the embed code; blank hides the map
+
 
 # Reading Files
 include:
