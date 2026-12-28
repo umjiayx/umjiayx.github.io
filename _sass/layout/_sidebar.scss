@@ -318,3 +318,25 @@
     }
   }
 }
+
+/*
+   Visitor map
+   ========================================================================== */
+
+.visitor-map {
+  display: none; // hidden on small screens, where the sidebar becomes a header
+  width: 175px;  // same as the avatar
+  max-width: 100%;
+  margin-top: 1em;
+
+  @include breakpoint($large) {
+    display: block;
+  }
+
+  // !important is needed to override the widget's inline styles
+  .mapmyvisitors-visitors,
+  .mapmyvisitors-date {
+    font-size: 9px !important;
+    line-height: 12px !important;
+  }
+}
