@@ -17,7 +17,7 @@ I am a final-year PhD student in Electrical and Computer Engineering at the **Un
 
 <div class="cv-list">
   <div class="cv-row">
-    <div class="cv-logo"><img src="/images/logos/umich.png" alt="University of Michigan"></div>
+    <div class="cv-logo"><img src="/images/logos/umich-navy.png" alt="University of Michigan"></div>
     <div class="cv-body">
       <div class="cv-entry">
         <div class="cv-line"><span><strong>Ph.D., Electrical and Computer Engineering</strong></span><span class="cv-date">2023 – 2027 (expected)</span></div>
@@ -62,7 +62,7 @@ I am a final-year PhD student in Electrical and Computer Engineering at the **Un
     </div>
   </div>
   <div class="cv-row">
-    <div class="cv-logo"><img src="/images/logos/umich.png" alt="University of Michigan"></div>
+    <div class="cv-logo"><img src="/images/logos/umich-navy.png" alt="University of Michigan"></div>
     <div class="cv-body">
       <div class="cv-line"><span><strong>Graduate Student Instructor</strong>, University of Michigan</span><span class="cv-date">2022 – 2025</span></div>
       <div class="cv-desc">Matrix methods, optimization, and machine learning courses</div>
